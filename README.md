@@ -36,30 +36,35 @@ I am currently expanding my interests beyond robotics into **software developmen
 
 ### Programming
 
-<img src="resources/Arduino.png" width="65"> <img src="resources/cplusplus.png" width="65"> <img src="resources/python.png" width="65">
-
-`C++` `Python` `Arduino`
+`C++` `Python` `JavaScript` `Java` `SQL`
 
 ### Robotics
 
-`ROS 2` `micro-ROS` `ESP32` `LiDAR`  
-`AMCL` `PID Control` `Autonomous Navigation`
-`Embedded Systems`  
-`Omnidirectional Robot Control`
+`ROS 2` `micro-ROS` `LiDAR` `AMCL`\
+`PID Control` `Autonomous Navigation` `Omnidirectional Robot Control`
+
+### Computer Vision
+
+`OpenCV` `MediaPipe` `YOLO` `Pixy2` `OpenMV`
 
 ### Hardware & Design
 
-<img src="resources/fusion.png" width="65">
-
-`Arduino` `ESP32` `POP-32` `Pixy2` `OpenMV`  
+`ESP32` `Arduino` `POP-32` `Embedded Systems` `Soldering`\
 `Fusion 360` `3D Printing`
 
 > **[📄 Click here to view my robot designs](projects/robot.md)**
 
-### Leadership & Collaboration
+### Web Development
 
-`Team Leadership` `Technical Mentoring`  
-`Project Management` `Cross-functional Collaboration`
+`HTML` `CSS` `MongoDB` `Postman`
+
+### Tools
+
+`Linux` `Git` `GitHub`
+
+### Leadership
+
+`Robotics Club President (~20 members)` `Technical Mentoring` `Project Management`
 
 ---
 
