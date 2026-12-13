@@ -4,6 +4,7 @@
 
 - [😎 About Me](#-about-me)
 - [🤖 Featured Robot Projects](#-featured-robot-projects)
+- [💻 Featured Software Projects](#-featured-software-projects)
 - [🏆 Competition Highlights](#-competition-highlights)
 - [🌏 Additional Activities](#-additional-activities)
 - [🎓 Education](#-education)
@@ -78,6 +79,16 @@ I have designed and developed robots for **autonomous navigation, robot soccer, 
 | **RoboCup Soccer Robot 2025** | ESP32 · OpenMV · Pixy2 · PID · Omni Wheels | 🥈 1st Runner-Up |
 | **WRO Future Engineers 2023 Thailand** | Arduino · Computer Vision · PID · Sensors | 🥇 1st Place |
 | **WRO Future Engineers 2023 International** | Arduino · Computer Vision · PID · Sensor | <img src="resources/thaiflag.png" width="25" height="25"> 7th Place |
+
+---
+
+# 💻 Featured Software Projects
+
+I am building software and computer vision projects alongside my robotics work.
+
+| Project | Technologies | Description |
+|---|---|---|
+| [**Face Mesh Detection**](https://github.com/<your-username>/face-mesh-mediapipe) | Python · MediaPipe · OpenCV | Detects faces in images and videos and draws the face mesh and iris landmarks |
 
 ---
 
