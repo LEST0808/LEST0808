@@ -88,7 +88,7 @@ I am building software and computer vision projects alongside my robotics work.
 
 | Project | Technologies | Description |
 |---|---|---|
-| [**Face Mesh Detection**](https://github.com/<your-username>/face-mesh-mediapipe) | Python · MediaPipe · OpenCV | Detects faces in images and videos and draws the face mesh and iris landmarks |
+| [**Face Mesh Detection**](https://github.com/LEST0808/Face-mesh-Mediapipe) | Python · MediaPipe · OpenCV | Detects faces in images and videos and draws the face mesh and iris landmarks |
 
 ---
 
