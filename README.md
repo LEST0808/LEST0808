@@ -30,6 +30,7 @@ I am currently expanding my interests beyond robotics into **software developmen
 - Gmail: gain2551@gmail.com
 - Instagram: gain._.vichaiwat
 - Line: gain20052551
+- Tel: (+66)94-817-8817
 
 ---
 
